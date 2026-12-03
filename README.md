@@ -174,7 +174,6 @@ playwright-ecommerce/
 |---|---|
 | Chromium | ✅ Active |
 | Firefox | ✅ Active |
-| WebKit | ⚠️ Pending (ad handling fix) |
 
 ---
 
